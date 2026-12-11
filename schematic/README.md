@@ -6,6 +6,8 @@ The fan runs from a center-positive 12 V adapter via a latching on/off switch. J
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |
