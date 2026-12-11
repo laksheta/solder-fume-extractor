@@ -1,28 +1,32 @@
-# Bill of Materials
+# Bill of materials
 
 [Back to Solder Fume Extractor](../README.md)
 
-Amounts are in Indonesian rupiah and apply to the full quantity on each row. References checked on 11 December 2026 include indexed prices and prices from the project brief. An **estimate** is a planning allowance. Shopee search links help locate an appropriate variant. Check stock, variant and checkout price before ordering. Shipping and tools are excluded.
+Prices are Shopee listing references in Indonesian rupiah before shipping. Check the variant and checkout price before ordering.
 
-## Base build
+## Desktop build
 
-| Ref. | Part | Qty | Line price | Basis | Buy / find |
-| --- | --- | ---: | ---: | --- | --- |
-| F1 | Arctic P12 Pro, 120 mm, 12 V PWM | 1 | Rp0 | Reused; dedicated-fan option below | [Shopee listing](https://shopee.co.id/ARCTIC-P12-Pro-%7C-120-mm-PWM-Fan-i.158108308.52806674898) |
-| FL1 | Activated-carbon solder filter pad | 1 | Rp21.500 | Attachment reference; price and dimensions to recheck | [Shopee listing](https://shopee.co.id/%28COD%29-Activated-Carbon-Filter-Solder-Smoke-Absorber-ESD-Fume-Extractor-Filter-i.1449063855.42504430320) |
-| PS1 | Regulated 12 V DC, 1 A adapter, center-positive | 1 | Rp22.000–37.000 | Estimate; choose a matching jack | [Shopee search](https://shopee.co.id/search?keyword=adaptor%2012v%201a%20dc%205.5%202.1%20regulated) |
-| J1/J2 | Matching barrel jack and keyed 4-pin PC fan pigtail | 1 set | Rp6.000–15.000 | Estimate | [Shopee search](https://shopee.co.id/search?keyword=jack%20dc%205.5%202.1%20female%20kabel%20fan%204%20pin%20pwm) |
-| SW1 | SPST switch rated ≥1 A at 12 V DC | 1 | Rp4.000–8.000 | Estimate | [Shopee search](https://shopee.co.id/search?keyword=saklar%20rocker%20on%20off%20spst%2012v%20dc) |
-| G1/G2 | 120 mm metal fan guards | 2 | Rp8.000–16.000 | Estimate for pair | [Shopee search](https://shopee.co.id/search?keyword=fan%20grill%20120mm%20metal) |
-| M1 | Hood, filter rails, stand, wire and fasteners | 1 lot | Rp0–22.000 | Estimate; reuse scrap sheet for the low end | [Shopee search](https://shopee.co.id/search?keyword=lembaran%20pvc%20foam%20board%203mm%20plat%20bracket) |
+| Part | Quantity | Line price | Shopee |
+| --- | ---: | ---: | --- |
+| Spare 120 × 120 mm fan | 1 | Rp0 | Already owned |
+| Activated-carbon foam pad | 1 | Rp21.000 | [Joyful21](https://shopee.co.id/product/485254657/42354757727) |
+| 120 mm metal intake grille | 1 | Rp3.500 | [Sukses Electrical](https://shopee.co.id/product/1917261709/44033738386) |
+| 100 mm zip ties | 1 pack | Rp2.900 | [LiloStoreMalang](https://shopee.co.id/product/149112987/15762407968) |
+| Stand | 1 | Rp0 | Reuse scrap |
+| Existing fan power setup | 1 | Rp0 | Reuse if it already runs this fan reliably |
 
-**Subtotal** Rp61.500–119.500
+**Base total** Rp27.400.
 
-## Options
+The pad listing omits dimensions. Confirm the seller's pad measures at least 120 × 120 mm before ordering. A 130 × 130 mm or larger foam pad can be trimmed to fit. Use four ties for the grille and separate clips or ties for the removable pad.
 
-| Ref. | Part | Qty | Line price | Basis | Buy / find |
-| --- | --- | ---: | ---: | --- | --- |
-| F1 | Dedicated Arctic P12 Pro | 1 | Rp89.000 | Shopee listing reference; voucher price | [Shopee listing](https://shopee.co.id/ARCTIC-P12-Pro-%7C-120-mm-PWM-Fan-i.158108308.52806674898) |
-| M2 | Short exhaust duct and outlet fitting | 1 set | Rp25.000–60.000 | Estimate; size to the actual outlet | [Shopee search](https://shopee.co.id/search?keyword=ducting%20fleksibel%20exhaust%20fan%20120mm) |
+## Optional parts
 
-**Subtotal** Rp114.000–149.000
+| Part | Quantity | Line price | Shopee |
+| --- | ---: | ---: | --- |
+| Metal L-brackets for the stand | 2 | Rp6.000–11.400 | [Siku Besi L](https://shopee.co.id/product/91749576/52155902839) |
+| Rear grille if the blades are accessible | 1 | Rp3.500 | [Sukses Electrical](https://shopee.co.id/product/1917261709/44033738386) |
+| 12 V DC, 1 A adapter with 5.5 × 2.1 mm plug, if the fan label calls for 12 V and its current rating fits | 1 | Rp19.500 | [Jakarta Selatan Computer](https://shopee.co.id/product/39744852/850854149) |
+| Screw-terminal barrel jack for a compatible bare-wire fan | 1 | Rp3.100 | [5.5 × 2.1 mm female jack](https://shopee.co.id/product/1135641763/25162448719) |
+| Barrel-to-fan cable for a compatible four-pin PC fan | 1 | Rp30.000–60.000 | [AGIS' Shop](https://shopee.co.id/product/210838310/29374758665) |
+
+**Total with stand brackets** Rp33.400–38.800. Power and the rear grille are priced separately. Choose the connector that matches your fan, and confirm supply polarity before connecting it.
