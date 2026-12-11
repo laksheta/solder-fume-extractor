@@ -1,6 +1,8 @@
-# Solder fume extractor in LTspice
+# Optional fan power circuit in LTspice
 
 [Back to wiring and pin connections](../README.md)
+
+This model illustrates the optional switched 12 V circuit using the ARCTIC P12 Pro as a reference load. The spare fan in the desktop build can use its existing compatible power setup.
 
 [Open or download the editable .asc](fan-power.asc)
 

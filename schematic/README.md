@@ -1,12 +1,14 @@
-# Wiring schematic
+# Optional 12 V wiring reference
 
 [Back to Solder Fume Extractor](../README.md) · [Bill of materials](../bom/README.md)
 
-The fan runs from a center-positive 12 V adapter via a latching on/off switch. J1 barrel and the fan ground share the return.
+The desktop build reuses the existing power setup if it already runs the spare fan reliably. Check the spare fan's label and connector before buying or wiring a replacement supply.
 
-[![Open full-size wiring schematic](wiring.svg)](wiring.svg)
+This reference shows a 12 V ARCTIC P12 Pro four-pin fan connected to a center-positive barrel jack via an optional latching on/off switch. It applies to that fan and connector. Verify the manufacturer's pinout for any other fan.
 
-[Run the LTspice model or view its screenshot](ltspice/README.md)
+[![Open full-size optional 12 V wiring schematic](wiring.svg)](wiring.svg)
+
+[Run the LTspice reference model or view its screenshot](ltspice/README.md)
 
 ## Connections
 
@@ -19,5 +21,5 @@ The fan runs from a center-positive 12 V adapter via a latching on/off switch. J
 
 ## Wiring checks
 
-- Follow the keyed connector and the manufacturer pinout. Insulate the unused tachometer and PWM wires separately. The P12 Pro is specified at 12 V and 0.33 A. [ARCTIC P12 Pro specifications](https://www.arctic.de/media/f4/9f/31/1750412251/Spec_Sheet_P12_Pro_EN.pdf#page=2)
-- Choose the jack to match both the plug dimensions and polarity. Fit the switch in the positive lead.
+- Follow the keyed connector and the manufacturer pinout. Insulate unused tachometer and PWM wires separately. The P12 Pro is rated 12 V and 0.33 A. [ARCTIC P12 Pro specifications](https://www.arctic.de/media/f4/9f/31/1750412251/Spec_Sheet_P12_Pro_EN.pdf#page=2)
+- Choose a supply that matches the fan voltage and provides sufficient current. Confirm plug size and polarity. If adding the switch, put it in the positive lead.
