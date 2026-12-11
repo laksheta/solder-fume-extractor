@@ -1,7 +1,7 @@
-# Visual Overview
+# Visual overview
 
-[Back to Solder Fume Extractor](../README.md) · [Wiring schematic](../schematic/README.md)
+[Back to Solder Fume Extractor](../README.md) · [Bill of materials](../bom/README.md)
 
-A side view of the soldering station, with airflow from the solder joint through the hood and out of the work area.
+The side view shows the assembled desktop unit. The pad faces the solder joint and sits against the grille, with the grille fastened to the fan intake.
 
-[![Open full-size project overview](overview.svg)](overview.svg)
+[![Open the desktop assembly drawing](overview.svg)](overview.svg)
