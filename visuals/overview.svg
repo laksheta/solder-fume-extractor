@@ -25,11 +25,10 @@
   <path d="M238 248q48-39 120-39h21" fill="none" stroke="#086b64" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
   <text x="308" y="192" fill="#086b64" font-size="15" font-weight="700" text-anchor="middle">Airflow</text>
 
-  <path d="M481 262v15h61m-91-15v15h-58" fill="none" stroke="#546c7c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="401" y="151" width="23" height="114" rx="4" fill="url(#foam)" stroke="#16283a" stroke-width="2"/>
-  <rect x="424" y="149" width="10" height="118" rx="2" fill="#d5e0e6" stroke="#546c7c" stroke-width="2"/>
+  <rect x="401" y="151" width="23" height="129" rx="4" fill="url(#foam)" stroke="#16283a" stroke-width="2"/>
+  <rect x="424" y="149" width="10" height="131" rx="2" fill="#d5e0e6" stroke="#546c7c" stroke-width="2"/>
   <path d="M425 158l8 6m-8 10 8 6m-8 10 8 6m-8 10 8 6m-8 10 8 6m-8 10 8 6m-8 10 8 6" fill="none" stroke="#546c7c"/>
-  <rect x="434" y="145" width="64" height="125" rx="5" fill="#c2d1da" stroke="#16283a" stroke-width="2"/>
+  <rect x="434" y="145" width="64" height="135" rx="5" fill="#c2d1da" stroke="#16283a" stroke-width="2"/>
   <rect x="442" y="157" width="48" height="101" rx="3" fill="#eff5f7" stroke="#8297a6"/>
   <path d="M452 163q32 32 17 51t11 38" fill="none" stroke="#546c7c" stroke-width="8" stroke-linecap="round"/>
   <path d="M508 209h219" fill="none" stroke="#086b64" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
@@ -45,5 +44,4 @@
     <path d="M453 120l-25 28"/>
     <path d="M595 120l-35 13-79 11"/>
   </g>
-  <text x="459" y="312" fill="#42596d" font-size="15" text-anchor="middle">Stand</text>
 </svg>
