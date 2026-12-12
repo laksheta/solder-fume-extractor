@@ -1,10 +1,15 @@
 # Solder Fume Extractor
 
-A compact desktop smoke collector made from four parts: a spare 120 × 120 mm fan, a metal grille, zip ties, and a cut-to-fit activated-carbon foam pad. The fan pulls air through the pad and discharges it at the rear.
+A compact desktop smoke collector uses a spare 120 × 120 mm fan, a metal grille, zip ties, and a cut-to-fit activated-carbon foam pad. The fan pulls air through the pad and discharges it at the rear. Parts cost about **Rp27.400** before shipping if you reuse the fan and its power supply.
 
-![Desktop fan, grille, and carbon pad assembly](visuals/overview.svg)
+[![Desktop fan, grille, and carbon pad assembly](visuals/overview.svg)](visuals/README.md)
 
-**Parts budget** Rp27.400 before shipping when you reuse the fan and its power supply. [Shopee bill of materials](bom/README.md)
+## Project files
+
+- [Visual overview](visuals/README.md) of the fan, metal grille, and carbon pad assembly
+- [Bill of materials](bom/README.md) with parts and Shopee links
+- [Optional 12 V wiring reference](schematic/README.md) for the fan and its power supply
+- [LTspice simulation](schematic/ltspice/README.md) of the optional fan wiring
 
 ## Assemble the desktop unit
 
@@ -14,10 +19,3 @@ A compact desktop smoke collector made from four parts: a spare 120 × 120 mm fa
 4. Use the power setup that already runs this fan, or check the fan label and connector before selecting a supply. Set the fan upright with the pad facing the solder joint. Brace the frame if it rocks. Start about 3–5 cm from the joint, keeping the pad clear of the hot iron, and check that air moves away from your face.
 
 The carbon-only build is a basic smoke and odor collector. For rosin-flux soldering, use effective local exhaust, and use HEPA filtration in bench-mounted units that return air to the room. [HSE solder fume guidance](https://www.hse.gov.uk/pubns/guidance/sr20.pdf)
-
-## Project files
-
-- [Visual overview](visuals/README.md)
-- [Shopee bill of materials](bom/README.md)
-- [Optional 12 V wiring reference](schematic/README.md)
-- [LTspice simulation of the optional wiring](schematic/ltspice/README.md)
