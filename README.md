@@ -2,7 +2,15 @@
 
 A compact desktop smoke collector uses a spare 120 × 120 mm fan, a metal grille, zip ties, and a cut-to-fit activated-carbon foam pad. The fan pulls air through the pad and discharges it at the rear. Parts cost about **Rp27.400** before shipping if you reuse the fan and its power supply.
 
-[![Desktop fan, grille, and carbon pad assembly](visuals/overview.svg)](visuals/README.md)
+## Finished build
+
+<img src="visuals/finished-build.jpg" alt="Side view of the finished extractor standing on a blue work mat" width="280">
+
+*Zip ties hold the activated-carbon pad against the grille on the 120 mm fan.*
+
+[<img src="visuals/demo-thumbnail.jpg" alt="Download the bench demo of the extractor beside a soldering iron" width="480">](https://github.com/laksheta/solder-fume-extractor/releases/download/finished-build/solder-fume-extractor-demo.mp4)
+
+[Download the bench demo (MP4, 44 seconds)](https://github.com/laksheta/solder-fume-extractor/releases/download/finished-build/solder-fume-extractor-demo.mp4).
 
 ## Project files
 
@@ -10,6 +18,8 @@ A compact desktop smoke collector uses a spare 120 × 120 mm fan, a metal grille
 - [Bill of materials](bom/README.md) with parts and Shopee links
 - [Optional 12 V wiring reference](schematic/README.md) for the fan and its power supply
 - [LTspice simulation](schematic/ltspice/README.md) of the optional fan wiring
+
+[![Desktop fan, grille, and carbon pad assembly](visuals/overview.svg)](visuals/README.md)
 
 ## Assemble the desktop unit
 
