@@ -2,6 +2,8 @@
 
 A compact desktop solder-smoke collector uses a spare 120 × 120 mm fan, a metal grille, and a removable activated-carbon pad held in place with zip ties. The fan draws air through the pad and exhausts it at the rear.
 
+[![Desktop fan, grille, and carbon pad assembly](visuals/overview.svg)](visuals/README.md)
+
 ## Status
 
 The desktop unit is assembled and shown in the bench demo. An optional 12 V fan power circuit is documented and modeled in LTspice.
