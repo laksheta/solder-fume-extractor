@@ -24,3 +24,8 @@ The desktop unit is assembled and shown in the bench demo. An optional 12 V fan 
 - [LTspice fan power model](schematic/ltspice/README.md)
 - [Bill of materials](bom/README.md)
 - [Validation plan and results](tests/README.md)
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
