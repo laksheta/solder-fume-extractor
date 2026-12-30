@@ -28,4 +28,4 @@ The desktop unit is assembled and shown in the bench demo. An optional 12 V fan 
 ---
 
 **Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
